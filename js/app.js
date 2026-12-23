@@ -12,12 +12,12 @@ import {
 } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore.js";
 
 const firebaseConfig = {
-  apiKey:            "AIzaSyDvOuoTdVNM0hpJ_TpXQmxEz6gdTkz8BdM",
-  authDomain:        "lastday-tech-up-1.firebaseapp.com",
-  projectId:         "lastday-tech-up-1",
-  storageBucket:     "lastday-tech-up-1.firebasestorage.app",
-  messagingSenderId: "176007963262",
-  appId:             "1:176007963262:web:25600fa1fd4b4520c1ee2f"
+  apiKey:            "AIzaSyDDa1Y4GFJlNQRqYhVNYJ9AfOr9G9ze-G8",
+  authDomain:        "lastday-tech-up-1-171dc.firebaseapp.com",
+  projectId:         "lastday-tech-up-1-171dc",
+  storageBucket:     "lastday-tech-up-1-171dc.firebasestorage.app",
+  messagingSenderId: "839899796252",
+  appId:             "1:839899796252:web:29875241a60d2498ffe0d9"
 };
 
 const firebaseApp = initializeApp(firebaseConfig);
